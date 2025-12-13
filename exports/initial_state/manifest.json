@@ -1,0 +1,11 @@
+{
+  "timestamp": "2025-12-13T19:45:34Z",
+  "files": {
+    "roles": "roles.json",
+    "ui": "ui.json",
+    "db_sqlite": "db.sqlite",
+    "db_sql": "db.sql",
+    "openapi": "openapi.json"
+  },
+  "notes": "Snapshot created by agent"
+}
