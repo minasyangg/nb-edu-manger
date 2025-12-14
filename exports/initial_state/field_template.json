@@ -1,0 +1,14 @@
+{
+  "name": "title",
+  "interface": "input",
+  "type": "string",
+  "uiSchema": {
+    "type": "string",
+    "x-component": "Input",
+    "title": "Название"
+  },
+  "defaultValue": null,
+  "primaryKey": false,
+  "unique": false,
+  "required": true
+}
